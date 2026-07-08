@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spesial Untuk Adekk Sayangku ❤️</title>
+    <style>
+        /* Latar Belakang Gradasi Ungu Gelap, Merah Muda, dan Putih */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Perpaduan warna ungu tua, pink imut, dan putih bersih */
+            background: linear-gradient(135deg, #2d142c 0%, #801336 35%, #ee4540 70%, #fff5f5 100%);
+            background-size: 400% 400%;
+            animation: gradientBg 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            color: #2d142c;
+        }
+
+        @keyframes gradientBg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Kotak Login */
+        #login-screen {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            backdrop-filter: blur(8px);
+            border: 2px solid #ee4540;
+            z-index: 10;
+            max-width: 360px;
+            width: 90%;
+        }
+
+        h2, h3 {
+            color: #801336;
+            margin-bottom: 20px;
+        }
+
+        input[type="password"] {
+            width: 80%;
+            padding: 12px;
+            border: 2px solid #ee4540;
+            border-radius: 25px;
+            outline: none;
+            font-size: 16px;
+            text-align: center;
+            transition: 0.3s;
+            background-color: #fff5f5;
+        }
+
+        input[type="password"]:focus {
+            box-shadow: 0 0 15px rgba(238, 69, 64, 0.5);
+        }
+
+        button {
+            background: linear-gradient(135deg, #801336, #ee4540);
+            color: white;
+            border: none;
+            padding: 12px 35px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 15px;
+            box-shadow: 0 5px 15px rgba(128, 19, 54, 0.3);
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(128, 19, 54, 0.5);
+        }
+
+        /* Konten Utama (Disembunyikan sebelum login) */
+        #main-content {
+            display: none;
+            width: 90%;
+            max-width: 550px;
+            background: rgba(255, 255, 255, 0.95);
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            text-align: center;
+            border: 3px solid #fff;
+            z-index: 5;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* Bingkai Foto Bulat */
+        .photo-container {
+            width: 180px;
+            height: 180px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid #ee4540;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Surat Cinta Bergulir */
+        .love-letter {
+            text-align: left;
+            line-height: 1.8;
+            font-size: 15px;
+            background: #fff5f5;
+            padding: 20px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            border-left: 5px solid #801336;
+            max-height: 250px;
+            overflow-y: auto;
+            box-shadow: inset 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        /* Pengaturan Tombol Banyak */
+        .button-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .interactive-btn {
+            background: #ffffff;
+            color: #801336;
+            border: 2px solid #ee4540;
+            padding: 12px 10px;
+            border-radius: 18px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .interactive-btn:hover {
+            background: linear-gradient(135deg, #801336, #ee4540);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Teks Pesan Kejutan */
+        #pesan-kejutan {
+            font-weight: bold;
+            color: #801336;
+            margin-top: 15px;
+            min-height: 50px;
+            font-size: 16px;
+            padding: 10px;
+            background: rgba(238, 69, 64, 0.1);
+            border-radius: 10px;
+        }
+
+        /* Animasi Hati Jatuh */
+        .heart {
+            position: fixed;
+            color: #ee4540;
+            font-size: 20px;
+            top: -10%;
+            z-index: 1;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% { top: -10%; transform: translateX(0) rotate(0deg); opacity: 1; }
+            100% { top: 110%; transform: translateX(100px) rotate(360deg); opacity: 0; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="hearts-container"></div>
+
+    <div id="login-screen">
+        <h3>Hai Sayang! ❤️</h3>
+        <p>Masukkan password rahasia kita untuk melihat ya ndutt:</p>
+        <input type="password" id="password-input" placeholder="Ketik di sini...">
+        <br>
+        <button onclick="cekPassword()">Buka Surat ✨</button>
+        <p id="error-msg" style="color: #ee4540; font-size: 14px; margin-top: 10px; display: none; font-weight: bold;">Eh, salah lho sayang.. Coba inget-inget lagi! 🥺</p>
+    </div>
+
+    <div id="main-content">
+        <h2>Untuk Pemilik Hatinya Abangg ❤️</h2>
+        
+        <div class="photo-container">
+            <img src="https://i.ibb.co.com/7JWCLnSK/03-B64-F49-9-F01-4-B5-D-A7-A1-AAD62062-ECBF-1-105-c.jpg" id="foto-pasangan" alt="Foto Kita">
+        </div>
+
+        <div class="love-letter">
+            <p>P,Sayangku,</p>
+            <p>Lewat web kecil yang aku buat khusus untuk adekk ini, abangggg ingin mengungkapkan rasa terima kasih abanggg yang paling dalam. Sejak adekkk hadir di hidup abanggg, dunianya abanggg berubah menjadi tempat yang jauh lebih indah, seindah warna gradasi latar belakang halaman ini.</p>
+            <p>Terima kasih sudah memilih untuk bertahan bersama abangg ya adekkk, mendengarkan segala cerita abang walau kadang ngeselinnn sihhh, dan selalu memberikan pelukan hangat lewat kata-kata adekkk walau jarang xixixixi saat abanggg sedang merasa lelah atau jatuh. adekkk adalah anugerah terindah yang selalu abangggg syukuri setiap harinya, cihuyy!!!.</p>
+            <p>Abanggg tahu kita tidak sempurna, dan mungkin ke depan akan ada banyak kerikil dalam perjalanan kita. Tapi selama tangan adekkk tetap menggenggam tangan abangg aw aw, abangg tidak pernah takut untuk melangkah sejauh apa pun itu.</p>
+            <p>Tetaplah menjadi cintakuu yang abangg kenal ya, si penyabar (kentut) yang selalu berhasil membuat abang geleng geleng sambil tersenyum. abanggg sayang adekkk hari ini, esok, dan untuk selamanya. 💕</p>
+        </div>
+
+        <h3>Pencet tombol ini yah ndutt: ✨</h3>
+        
+        <div class="button-grid">
+            <button class="interactive-btn" onclick="tampilPesan(1)">Kalo adek capek ☕</button>
+            <button class="interactive-btn" onclick="tampilPesan(2)">Kalau adekkk sedih 🥺</button>
+            <button class="interactive-btn" onclick="tampilPesan(3)">Alasan abanggg sayang kamu 🤔</button>
+            <button class="interactive-btn" onclick="tampilPesan(4)">Janji manisku wleee 🤙</button>
+            <button class="interactive-btn" onclick="tampilPesan(5)">K(ange)n gak? 🙈</button>
+            <button class="interactive-btn" onclick="tampilPesan(6)">Satu pesan rahasia gweh 🤫</button>
+        </div>
+
+        <div id="pesan-kejutan">Klik salah satu tombol di atas cuyy! !!!😉</div>
+    </div>
+
+    <script>
+        // === EDIT PASSWORD DI SINI ===
+        const PASSWORD_RAHASIA = "24_10_24"; 
+
+        function cekPassword() {
+            const input = document.getElementById("password-input").value;
+            const errorMsg = document.getElementById("error-msg");
+            
+            if (input.toLowerCase() === PASSWORD_RAHASIA.toLowerCase()) {
+                document.getElementById("login-screen").style.display = "none";
+                document.getElementById("main-content").style.display = "block";
+                mulaiAnimasiHati();
+            } else {
+                errorMsg.style.display = "block";
+            }
+        }
+
+        // === EDIT KATA-KATA TOMBOL DI SINI ===
+        function tampilPesan(id) {
+            const output = document.getElementById("pesan-kejutan");
+            if (id === 1) {
+                output.innerText = "Istirahat yang cukup ya adekkk sayanggggg. Jangan memaksainn diri adekkkk, kesehatanmu itu nomor satu buat abanggg! Semangat terus yaaa, cintanyaa abangggg 🥰☕";
+            } else if (id === 2) {
+                output.innerText = "Hei, jangan sedih sendirian yaa adekkkk. Sini cerita sama abanggg, abangg siap dengerin keluh kesah adekk kapan aja. I'm here for you, always bebyyyh. 🥺❤️";
+            } else if (id === 3) {
+                output.innerText = "Karena bersama adekkk, abangg gak berpura-pura menjadi orang lain. adekkk menerima segala kurang dan lebih nya abang dengan tulus. 💖";
+            } else if (id === 4) {
+                output.innerText = "abangggg berjanji akan selalu berusaha menjaga adekkk setia di samping adekkk, dan menemani anedkk melewati suka maupun duka. 🤙✨";
+            } else if (id === 5) {
+                output.innerText = "Kalau adekkk kangen, langsung chat atau telepon abang yahhh!, abanggg selalu nungguin kabar dari adekkk sayanggg kok, hehe. 🙈👉👈";
+            } else if (id === 6) {
+                output.innerText = "I love you to the moon and back adekkk ,Terima kasih ya sudah menjadi bagian paling berharga di hidup abanggg saat ini. 🤫💘";
+            }
+        }
+
+        function mulaiAnimasiHati() {
+            const container = document.getElementById("hearts-container");
+            setInterval(() => {
+                const heart = document.createElement("div");
+                heart.classList.add("heart");
+                heart.innerHTML = "❤️";
+                heart.style.left = Math.random() * 100 + "vw";
+                heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+                heart.style.fontSize = (Math.random() * 15 + 15) + "px";
+                container.appendChild(heart);
+
+                setTimeout(() => {
+                    heart.remove();
+                }, 5000);
+            }, 250);
+        }
+    </script>
+</body>
+</html>
